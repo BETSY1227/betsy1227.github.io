@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e3eefb">
+<title>Betsy Hwang · AI 产品经理</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='%23081935' d='M1 5h18v13H1z'/%3E%3Cpath fill='%23fff' d='M5 9h3v5H5zm7 0h3v5h-3z'/%3E%3Cpath fill='%23ff9b46' d='M8 0h4v4H8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./content.js"></script>
+<script defer src="./pixels.js"></script>
+<script defer src="./gallery.js"></script>
+<script defer src="./main.js"></script>
+</head>
+<body>
+<main id="desktop" aria-label="Betsy Hwang 的个人网站">
+  <header>
+    <h1 data-pixel="BETSY HWANG">Betsy Hwang</h1>
+    <p data-pixel="WALK OVER A FOLDER OR CLICK">移动到文件夹上，或直接点击</p>
+  </header>
+  <div class="rover" id="player" aria-hidden="true"></div>
+  <button class="folder blue" data-id="about" aria-label="About Me · 关于我"><span data-pixel="About Me"></span></button>
+  <button class="folder peach" data-id="work" aria-label="Portfolio · 作品和产品思考"><span data-pixel="Portfolio"></span></button>
+  <button class="folder yellow" data-id="contact" aria-label="Contact Me · 联系我"><span data-pixel="Contact Me"></span></button>
+  <footer><span data-pixel="WASD OR ARROW KEYS TO MOVE">用 WASD 或方向键移动</span><span data-pixel="TAP TO MOVE OR OPEN A FOLDER">轻触移动或打开文件夹</span></footer>
+</main>
+<div id="boot" aria-hidden="true"><div data-pixel="LOADING"></div><div class="meter"><b></b></div><div id="percent"></div><div class="rover"></div></div>
+<section id="inside" aria-label="文件夹" hidden>
+  <button id="back" class="pill">← Back</button>
+  <canvas id="signature" aria-hidden="true"></canvas>
+  <div id="pane"></div>
+</section>
+<dialog aria-labelledby="detailTitle"><div class="modal"><button id="close" aria-label="关闭详情">×</button><article></article></div></dialog>
+</body>
+</html>
