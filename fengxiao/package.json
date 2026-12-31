@@ -1,0 +1,1 @@
+{"name":"fengxiao-agent-eval","type":"module","private":true,"scripts":{"start":"node server.mjs","test":"node --test engine.test.mjs"},"engines":{"node":">=22"}}
