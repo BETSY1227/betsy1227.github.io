@@ -16,9 +16,9 @@ header p svg{height:calc(1.05 * var(--unit))}
 footer{position:absolute;bottom:5.7%;left:2.55%;pointer-events:none;width:max(199px,21.3vw)}
 footer span:last-child{display:none}
 .folder{--size:calc(11.6 * var(--unit));position:absolute;width:var(--size);left:var(--x);top:45.7%;transform:translateX(-50%);isolation:isolate;outline-offset:12px}
-.blue{--x:28%;--fill:#5396ed;--tab:#ffbf96;color:#377bcf}
-.peach{--x:50%;--fill:#ffc396;--tab:#ff9552;top:58%;color:#e67b30}
-.yellow{--x:72%;--fill:#ffc344;--tab:#ffb841;color:#d99410}
+.blue{--x:28%;--fill:#5396ed;--tab:#ffbf96;color:#245b9d}
+.peach{--x:50%;--fill:#ffc396;--tab:#ff9552;top:58%;color:#91410d}
+.yellow{--x:72%;--fill:#ffc344;--tab:#ffb841;color:#795000}
 .folder span{display:block;margin-top:10%;width:calc(var(--size)*var(--letters)/8)}
 .folder span svg{height:calc(var(--size)*.112)}
 .peach span{--letters:9}
